@@ -1,0 +1,1 @@
+![Architecture concept](https://raw.githubusercontent.com/AutomaticBeerpongTable/Wiki/main/Wiki%20images/hardware-architecture%200.1.jpg)
